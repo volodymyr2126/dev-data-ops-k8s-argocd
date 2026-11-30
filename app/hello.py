@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def hello():
-   return "Hello, GitOps! v1\n"
+   return "Hello, GitOps! v2\n"
 
 
 if __name__ == "__main__":
