@@ -7,4 +7,4 @@ resources:
 images:
 - name: hello-gitops
   newName: volodymyr2126/hello-argocd
-  newTag: e511017ea5c815690733498bbb463aed66e11608
+  newTag: a90f6a1f1a04d1e7a107927c9e881f89f5e022d4
