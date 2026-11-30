@@ -2,9 +2,9 @@ apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
 namespace: hello-gitops
 resources:
-  - deployment.yaml
-  - service.yaml
+- deployment.yaml
+- service.yaml
 images:
-  - name: hello-gitops
-    newName: volodymyr2126/hello-argocd
-    newTag: latest
+- name: hello-gitops
+  newName: volodymyr2126/hello-argocd
+  newTag: e511017ea5c815690733498bbb463aed66e11608
